@@ -1,0 +1,239 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+}
+
+header {
+  background-color:black; 
+  padding: 5px 20px;
+  font-size: 20px;
+}
+
+.navbar-bra {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-size: 20px;
+  color:#be4949;
+}
+
+.nav-link {
+  margin-right: 15px;
+  color: #ddd; 
+}
+
+.nav-link:hover {
+  color: #fff; 
+}
+
+.nav-item .nav-link.btn {
+  margin-left: 15px;
+  padding: 5px 15px;
+  border-radius: 15px;
+ 
+  color: #000; 
+}
+
+.nav-link.btn:hover {
+  background-color: #e0a800; 
+  color: #000;
+}
+
+.hero-section {
+  background-image: url('img2.jpeg'); 
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position: center;
+  
+  height: 60vh;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color:red;
+}
+
+.hero-section p {
+  font-size: 3rem;
+  margin-bottom: 0;
+  color:black;
+  padding-bottom:200px;
+}
+
+.signature-dishes {
+  background-color:  #be4949; 
+  color: black; 
+  height: fit-content;
+}
+
+.signature-dishes .dish {
+  text-align: center;
+}
+
+.signature-dishes img {
+  border-radius: 50%;
+  width: 200px; 
+  height: 200px; 
+  object-fit: cover; 
+}
+
+.signature-dishes h5 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+.about img {
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+.catering{
+  background-color: #c7c8c9;
+}
+.catering i {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color:black;
+}
+
+.catering h5 {
+  font-size: 1.25rem;
+}
+
+.menu img {
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  width: 230px; 
+  height: 230px; 
+}
+
+.menu h5 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+
+.chef img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.reservation{
+  background-image: url('pizza1.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  display: flex;
+}
+
+.form{
+  width: 40%;
+}
+
+.blog img {
+  width: 200px;
+  height: 200px;
+ object-fit: cover;
+}
+.testimonials{
+  background-color: #343a40;
+  color: #c7c8c9;
+}
+.testimonials img {
+  width: 200px;
+  height: 200px;
+ object-fit: cover;
+}
+.contactDiv{
+  align-content: center;
+  color:red;
+}
+.contactDiv img{
+    float:left;
+    width:500px;
+    height:400px;
+}
+.contactForm{
+    float:right;
+    padding-right:300px;
+    
+}
+.mb-50{
+    width:500px;
+    left:250px;
+    bottom:300px;
+    position:relative;
+    padding:10px;
+   
+}
+.contactDiv button{
+    bottom:300px;
+    left:60px;
+    position:relative;
+}
+.row50{
+    bottom:200px;
+    left:70px;
+    position:relative;
+}
+.col50 h4{
+    bottom:170px;
+    position:relative;
+   left:80px;
+}
+.col50 p{
+    bottom:160px;
+    position:relative;
+    left:80px;
+}
+.col51 h4{
+    display:inline-block;
+    bottom:140px;
+    position:relative;
+    left:80px;
+   
+}
+.col51 p{
+    display:flex;
+    align-items:flex-start;
+    bottom:130px;
+    position:relative;
+    left:80px;
+    
+}
+.col52 h4{
+   display:flex;
+    align-items:flex-start;
+    bottom:110px;
+    position:relative;
+    left:80px;
+}
+.col52 p{
+   display:flex;
+    align-items:flex-start;
+    bottom:100px;
+    position:relative;
+    left:80px;
+}
+.col53 h4{
+   display:flex;
+    align-items:flex-start;
+    bottom:80px;
+    position:relative;
+    left:80px;
+}
+.col53 p{
+   display:flex;
+    align-items:flex-start;
+    bottom:70px;
+    position:relative;
+    left:80px;
+}
+footer {
+  background-color: #343a40;
+  color: #fff;
+}
+
+footer a {
+  color: #ffc107;
+}
